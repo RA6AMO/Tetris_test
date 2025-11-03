@@ -1,0 +1,11 @@
+﻿  pch.cpp
+  DatabaseManager.cpp
+  DrawFild.cpp
+  ResultsTableManager.cpp
+  Tetris.cpp
+  TetrisController.cpp
+  TetrisDlg.cpp
+  TetrisGame.cpp
+  Generating Code...
+  sqlite3.c
+  Tetris.vcxproj -> C:\Users\Леша\Desktop\tet_forgit\x64\Debug\Tetris.exe
