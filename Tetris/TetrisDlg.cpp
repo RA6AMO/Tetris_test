@@ -486,30 +486,35 @@ void CTetrisDlg::UpdateButtons()
  
 void CTetrisDlg::OnBnClickedResultsandgame()
 {
-	//if (m_pController == nullptr) return;
-	if (m_pController->IsGameRunning())
-	{
-		return;
-	}
-	if (m_showingResults)
-	{
-		if (m_pResultsTable)
-		{
-			m_pResultsTable->SetVisible(false);
-		}
-		if (m_pGameField && ::IsWindow(m_pGameField->GetSafeHwnd()))
-		{
-			m_pGameField->ShowWindow(SW_SHOW);
-		}
+    
+  //if (m_pController == nullptr) return;
 
-		if (CWnd* pWnd = GetDlgItem(IDC_STATIC))
-			pWnd->ShowWindow(SW_SHOW);
-		if (CWnd* pWnd = GetDlgItem(IDC_SCORE_LABLE))
-			pWnd->ShowWindow(SW_SHOW);
-		if (CWnd* pWnd = GetDlgItem(IDC_TIME_SKORE))
-			pWnd->ShowWindow(SW_SHOW);
-		if (CWnd* pWnd = GetDlgItem(IDC_STATIC2))
-			pWnd->ShowWindow(SW_SHOW);
+    if (m_pController->IsGameRunning())
+    {
+        
+        return;
+    }
+
+    if (m_showingResults)
+    {
+        
+        if (m_pResultsTable)
+        {
+            m_pResultsTable->SetVisible(false);
+        }
+        if (m_pGameField && ::IsWindow(m_pGameField->GetSafeHwnd()))
+        {
+            m_pGameField->ShowWindow(SW_SHOW);
+        }
+        
+        if (CWnd* pWnd = GetDlgItem(IDC_STATIC))
+            pWnd->ShowWindow(SW_SHOW);
+        if (CWnd* pWnd = GetDlgItem(IDC_SCORE_LABLE))
+            pWnd->ShowWindow(SW_SHOW);
+        if (CWnd* pWnd = GetDlgItem(IDC_TIME_SKORE))
+            pWnd->ShowWindow(SW_SHOW);
+        if (CWnd* pWnd = GetDlgItem(IDC_STATIC2))
+            pWnd->ShowWindow(SW_SHOW);
 		if (CWnd* pWnd = GetDlgItem(IDC_STATIC_ENT))
 			pWnd->ShowWindow(SW_SHOW);
 		if (CWnd* pWnd = GetDlgItem(IDC_STATIC_ST))
@@ -520,32 +525,33 @@ void CTetrisDlg::OnBnClickedResultsandgame()
 			pWnd->ShowWindow(SW_SHOW);
 		if (CWnd* pWnd = GetDlgItem(IDC_STATIC_ESC))
 			pWnd->ShowWindow(SW_SHOW);
-		SetDlgItemText(IDC_RESULTSANDGAME, L"Results");
-		m_showingResults = false;
-	}
-	else
-	{
-		if (m_pGameField && ::IsWindow(m_pGameField->GetSafeHwnd()))
-		{
-			m_pGameField->ShowWindow(SW_HIDE);
-		}
-		if (m_pResultsTable)
-		{
-			m_pResultsTable->SetVisible(true);
-			if (m_pDatabase)
-			{
-				m_pResultsTable->UpdateTable(m_pDatabase);
-			}
-		}
-
-		if (CWnd* pWnd = GetDlgItem(IDC_STATIC))
-			pWnd->ShowWindow(SW_HIDE);
-		if (CWnd* pWnd = GetDlgItem(IDC_SCORE_LABLE))
-			pWnd->ShowWindow(SW_HIDE);
-		if (CWnd* pWnd = GetDlgItem(IDC_TIME_SKORE))
-			pWnd->ShowWindow(SW_HIDE);
-		if (CWnd* pWnd = GetDlgItem(IDC_STATIC2))
-			pWnd->ShowWindow(SW_HIDE);
+        SetDlgItemText(IDC_RESULTSANDGAME, L"Results");
+        m_showingResults = false;
+    }
+    else
+    {
+        
+        if (m_pGameField && ::IsWindow(m_pGameField->GetSafeHwnd()))
+        {
+            m_pGameField->ShowWindow(SW_HIDE);
+        }
+        if (m_pResultsTable)
+        {
+            m_pResultsTable->SetVisible(true);
+            if (m_pDatabase)
+            {
+                m_pResultsTable->UpdateTable(m_pDatabase);
+            }
+        }
+        
+        if (CWnd* pWnd = GetDlgItem(IDC_STATIC))
+            pWnd->ShowWindow(SW_HIDE);
+        if (CWnd* pWnd = GetDlgItem(IDC_SCORE_LABLE))
+            pWnd->ShowWindow(SW_HIDE);
+        if (CWnd* pWnd = GetDlgItem(IDC_TIME_SKORE))
+            pWnd->ShowWindow(SW_HIDE);
+        if (CWnd* pWnd = GetDlgItem(IDC_STATIC2))
+            pWnd->ShowWindow(SW_HIDE);
 		if (CWnd* pWnd = GetDlgItem(IDC_STATIC_ENT))
 			pWnd->ShowWindow(SW_HIDE);
 		if (CWnd* pWnd = GetDlgItem(IDC_STATIC_ST))
@@ -556,9 +562,9 @@ void CTetrisDlg::OnBnClickedResultsandgame()
 			pWnd->ShowWindow(SW_HIDE);
 		if (CWnd* pWnd = GetDlgItem(IDC_STATIC_ESC))
 			pWnd->ShowWindow(SW_HIDE);
-		SetDlgItemText(IDC_RESULTSANDGAME, L"Game");
-		m_showingResults = true;
-	}
+        SetDlgItemText(IDC_RESULTSANDGAME, L"Game");
+        m_showingResults = true;
+    }
 }
 
  

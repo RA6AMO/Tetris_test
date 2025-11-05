@@ -25,7 +25,11 @@
 #ifndef APSTUDIO_READONLY_SYMBOLS
 #define _APS_NEXT_RESOURCE_VALUE        130
 #define _APS_NEXT_COMMAND_VALUE         32771
+<<<<<<< HEAD
 #define _APS_NEXT_CONTROL_VALUE         1013
+=======
+#define _APS_NEXT_CONTROL_VALUE         1007
+>>>>>>> fe9fc1339093def8a35384e9ff3f85209e4778a5
 #define _APS_NEXT_SYMED_VALUE           101
 #endif
 #endif
